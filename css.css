@@ -1,0 +1,55 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+main{
+    display: flex;
+}
+header, footer{
+    background-color: #00838F;
+    color: white;
+    padding: 5px;
+    font-size: 130%;
+    text-align: center;
+}
+.lewa{
+    background-color: #EFEFEF;
+    width: 55%;
+
+
+}
+.gora{
+    height: 150px;
+    margin: 0%;
+}
+.dol{
+    height: 300px;
+    margin: 0%;
+}
+.prawa{
+    background-color: #4FB3Bf;
+    width: 45%;
+    height: 450px;
+    text-align: center;
+}
+img{
+    box-shadow: 10px 7px dimgray;
+    margin: 20px;
+}
+table, th, td{
+    border: 1px solid #4FB3Bf;
+    border-collapse: collapse;
+
+}
+table{
+    margin: 0 auto;
+    width: 80%;
+}
+tr:hover{
+    background-color:#4FB3Bf
+}
+h3{
+    padding:  18px 0px;
+    margin: auto;
+}
